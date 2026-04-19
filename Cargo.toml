@@ -1,0 +1,25 @@
+[package]
+name = "what-is-sansio"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "*", features = ["rt-multi-thread", "net", "io-util", "sync", "macros", "time"] }
+serde = { version = "*", features = ["derive"] }
+bincode = "*"
+
+[[example]]
+name = "local_sync"
+path = "examples/local_sync.rs"
+
+[[example]]
+name = "local_async"
+path = "examples/local_async.rs"
+
+[[example]]
+name = "remote_sync"
+path = "examples/remote_sync.rs"
+
+[[example]]
+name = "remote_async"
+path = "examples/remote_async.rs"
